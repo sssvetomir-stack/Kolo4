@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тема сообщества | Коло</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="page-styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand back-home" href="index.html#forum">
+      <span class="brand-mark">K</span>
+      <span>Кооператив «Коло»</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html#forum">Все темы</a>
+      <a href="communication.html">Коммуникация</a>
+      <a href="community.html">Сообщество</a>
+      <a href="index.html">Главная</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="topic-page">
+      <div class="topic-page-inner">
+        <a class="topic-back" href="index.html#forum">← Вернуться к темам сообщества</a>
+        <article class="topic-detail panel" id="topicDetail">
+          <p class="muted">Загрузка темы...</p>
+        </article>
+
+        <section class="comments-section">
+          <div class="section-heading">
+            <p class="eyebrow">Обсуждение</p>
+            <h2>Комментарии</h2>
+          </div>
+          <form id="commentForm" class="comment-form panel">
+            <label>
+              Ваше имя
+              <input name="author" required placeholder="Имя участника">
+            </label>
+            <label>
+              Комментарий
+              <textarea name="message" rows="5" required placeholder="Напишите мнение, вопрос или предложение"></textarea>
+            </label>
+            <button class="button primary" type="submit">Опубликовать комментарий</button>
+          </form>
+          <div class="comments-list" id="commentsList"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>Кооператив «Коло»</span><a href="index.html#forum">Все темы</a></footer>
+  <script src="topic.js?v=1"></script>
+</body>
+</html>

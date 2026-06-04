@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-client-id" content="">
+  <title>Кооператив «Коло» | Возможности через сотрудничество</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Кооператив Коло">
+      <span class="brand-mark">K</span>
+      <span>Кооператив «Коло»</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="cooperative.html">О кооперативе</a>
+      <a href="membership.html">Членство</a>
+      <a href="governance.html">Управление</a>
+      <a href="voting.html">Голосование</a>
+      <a href="community.html">Общение</a>
+      <a href="reports.html">Новости</a>
+    </nav>
+    <label class="language-picker">
+      <span class="language-icon" aria-hidden="true">🌐</span>
+      <span class="active-language-flag flag-uk" id="activeLanguageFlag" aria-hidden="true"></span>
+      <span class="language-label">Язык</span>
+      <select id="languageSelect" aria-label="Язык сайта">
+        <option value="uk">🇺🇦 Українська</option>
+        <option value="en">🇬🇧 English</option>
+        <option value="de">🇩🇪 Deutsch</option>
+        <option value="fr">🇫🇷 Français</option>
+        <option value="it">🇮🇹 Italiano</option>
+        <option value="ru">ᴿᵁ Русский</option>
+      </select>
+    </label>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img src="assets/community-hero.png" alt="Публичная гражданская встреча в швейцарском городе">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Торгово-промышленный и социальный кооператив</p>
+        <h1>«Коло» объединяет таланты в Швейцарии</h1>
+        <p class="lead">Совместное производство, честная торговля, обучение и социальные проекты для профессиональной интеграции переселенцев. Каждый член участвует в управлении по принципу «один член — один голос».</p>
+        <div class="counter">
+          <span id="memberCount">70 000</span>
+          <small>зарегистрированных участников кооператива</small>
+        </div>
+        <div class="hero-actions">
+          <a class="button primary" href="#join">Стать членом</a>
+          <a class="button secondary" href="#mission">Как работает «Коло»</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band status-grid" aria-label="Показатели платформы">
+      <div>
+        <span id="paidTotal">7 000 000 CHF</span>
+        <small>членские и партнерские взносы</small>
+      </div>
+      <div>
+        <span id="registeredTotal">46 120</span>
+        <small>профилей участников</small>
+      </div>
+      <div>
+        <span id="publicTotal">36</span>
+        <small>активных участников проектов</small>
+      </div>
+      <div>
+        <span id="realizedTotal">14</span>
+        <small>реализованных проектов</small>
+      </div>
+    </section>
+
+    <section id="mission" class="section">
+      <div class="section-heading">
+        <p class="eyebrow"><a class="eyebrow-link" href="social-economy.html">Социальная экономика</a></p>
+        <h2>Создаем работу и возможности вместе</h2>
+        <p class="muted">Кооператив помогает участникам раскрывать профессиональные и творческие способности, находить партнеров, производить и продавать товары и услуги.</p>
+      </div>
+      <div class="mission-grid">
+        <a class="mission-item" href="cooperative.html#integration">
+          <span>01</span>
+          <h3>Интеграция и работа</h3>
+          <p>Рабочие места, языковая поддержка, обучение и профессиональные связи в Швейцарии.</p>
+        </a>
+        <a class="mission-item" href="cooperative.html#trade">
+          <span>02</span>
+          <h3>Производство и торговля</h3>
+          <p>Совместный бренд, ярмарки, маркетинг и каналы сбыта продукции членов кооператива.</p>
+        </a>
+        <a class="mission-item" href="cooperative.html#fund">
+          <span>03</span>
+          <h3>Фонд талантов</h3>
+          <p>Микрогранты до 3 000 CHF, беспроцентные займы и консультации для новых проектов.</p>
+        </a>
+        <a class="mission-item" href="governance.html">
+          <span>04</span>
+          <h3>Демократическое управление</h3>
+          <p>Общее собрание, представители секторов, открытые решения и финансовый контроль.</p>
+        </a>
+      </div>
+      <div class="sectors" aria-label="Направления кооператива">
+        <a href="sector-trade.html">Торговля</a><a href="sector-crafts.html">Ремесла</a><a href="sector-farming.html">Фермерство</a><a href="sector-culture.html">Культура</a><a href="sector-education.html">Образование</a><a href="sector-technology.html">Технологии</a>
+      </div>
+    </section>
+
+    <section id="join" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Вступление и поддержка</p>
+        <h2>Выберите формат участия</h2>
+      </div>
+
+      <div class="plans" role="tablist" aria-label="Варианты участия">
+        <button class="plan active" type="button" data-plan="donation">
+          <span>Поддержать кооператив</span>
+          <strong>от 100 CHF</strong>
+          <small>Взнос сторонника без оформления членства и права голоса.</small>
+        </button>
+        <button class="plan" type="button" data-plan="questionnaire">
+          <span>Стать членом</span>
+          <strong>100 CHF</strong>
+          <small>Заявление, профиль участника, доступ к программам и один голос.</small>
+        </button>
+        <button class="plan" type="button" data-plan="public">
+          <span>Активный участник</span>
+          <strong>100 CHF</strong>
+          <small>Членство, видео-визитка и участие в проектах или выборах сектора.</small>
+        </button>
+      </div>
+
+      <div class="workspace two-column">
+        <form id="joinForm" class="panel" autocomplete="on">
+          <h3>Заявление на участие</h3>
+          <button class="google-button" id="googleRegisterButton" type="button">
+            <span class="google-mark" aria-hidden="true">G</span>
+            <span>Зарегистрироваться через Google</span>
+          </button>
+          <p class="google-status muted" id="googleStatus" aria-live="polite"></p>
+          <div class="form-divider"><span>или заполните форму</span></div>
+          <label>
+            Имя и фамилия
+            <input name="name" required placeholder="Например: Olena Ivanenko">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="name@example.ch">
+          </label>
+          <label>
+            Кантон
+            <select name="canton">
+              <option>Zurich</option>
+              <option>Bern</option>
+              <option>Vaud</option>
+              <option>Geneva</option>
+              <option>Basel-Stadt</option>
+              <option>Ticino</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="conditional" data-for="questionnaire public">
+            Направление кооператива
+            <select name="sector">
+              <option>Торговля</option>
+              <option>Ремесла</option>
+              <option>Фермерство</option>
+              <option>Культура</option>
+              <option>Образование</option>
+              <option>Технологии</option>
+            </select>
+          </label>
+          <label>
+            Сумма, CHF
+            <input type="number" name="amount" min="100" step="10" value="100">
+          </label>
+          <label class="conditional" data-for="questionnaire public">
+            Цели и необходимая поддержка
+            <textarea name="needs" rows="3" placeholder="Работа, обучение, производство, сбыт, запуск проекта"></textarea>
+          </label>
+          <label class="conditional" data-for="questionnaire public">
+            Компетенции и предложение
+            <textarea name="offers" rows="3" placeholder="Что вы производите, умеете или готовы развивать вместе"></textarea>
+          </label>
+          <label class="conditional" data-for="public">
+            Ссылка на видео-визитку
+            <input name="video" placeholder="https://...">
+          </label>
+          <label class="check">
+            <input type="checkbox" name="terms" required>
+            <span>Принимаю Статут, кооперативные принципы и условия прекращения участия.</span>
+          </label>
+          <button class="button primary" type="submit">Подать заявление и внести взнос</button>
+        </form>
+
+        <aside class="panel">
+          <h3>Последний ID участника</h3>
+          <div class="id-box" id="issuedId">KOLO-156</div>
+          <p class="muted">Члены кооператива получают уникальный ID для доступа к голосованиям, отчетам и программам поддержки.</p>
+          <div class="divider"></div>
+          <h3>Прекращение участия</h3>
+          <label>
+            ID участника
+            <input id="cancelId" placeholder="KOLO-157">
+          </label>
+          <label>
+            Причина
+            <select id="cancelReason">
+              <option>Не соблюдены условия сотрудничества</option>
+              <option>Запрос участника</option>
+              <option>Ошибка платежа</option>
+            </select>
+          </label>
+          <button class="button danger" id="cancelButton" type="button">Прекратить участие и оформить возврат</button>
+          <ul class="activity" id="activityLog" aria-live="polite"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="resume" class="section resume-section">
+      <div class="section-heading">
+        <p class="eyebrow">Профессиональный профиль</p>
+        <h2>Рабочая анкета участника</h2>
+        <p class="muted">После регистрации заполните резюме. Администратор сможет подобрать проекты, обучение, партнеров и вакансии.</p>
+      </div>
+      <details class="resume-disclosure">
+        <summary>
+          <span><strong>Открыть профессиональный профиль</strong><small>Анкета резюме и реестр администратора</small></span>
+          <span class="disclosure-icon" aria-hidden="true">+</span>
+        </summary>
+      <form id="resumeForm" class="resume-form panel">
+        <input type="hidden" name="memberId">
+        <div class="resume-form-header">
+          <div><span class="resume-id" id="resumeMemberId">Сначала зарегистрируйтесь как член кооператива</span><h3>Резюме и профессиональные цели</h3></div>
+          <span class="resume-save-state" id="resumeSaveState">Черновик не сохранен</span>
+        </div>
+        <div class="resume-grid">
+          <label>Имя и фамилия<input name="fullName" required></label>
+          <label>Email<input type="email" name="resumeEmail" required></label>
+          <label>Телефон<input type="tel" name="phone" placeholder="+41 ..."></label>
+          <label>Кантон проживания<select name="resumeCanton"><option>Zurich</option><option>Bern</option><option>Vaud</option><option>Geneva</option><option>Basel-Stadt</option><option>Ticino</option><option>Other</option></select></label>
+          <label>Направление кооператива<select name="resumeSector"><option>Торговля</option><option>Ремесла</option><option>Фермерство</option><option>Культура</option><option>Образование</option><option>Технологии</option></select></label>
+          <label>Формат занятости<select name="employment"><option>Полная занятость</option><option>Частичная занятость</option><option>Проектная работа</option><option>Собственный проект</option><option>Стажировка или обучение</option></select></label>
+          <label>Готовность начать<select name="availability"><option>Сразу</option><option>В течение месяца</option><option>Через 1–3 месяца</option><option>Обсуждается</option></select></label>
+          <label>Разрешение на работу / статус<input name="workPermit" placeholder="Например: Status S"></label>
+          <label class="resume-wide">Желаемая роль или проект<input name="targetRole" required placeholder="Какую работу или проект вы ищете"></label>
+          <label class="resume-wide">Краткое профессиональное описание<textarea name="summary" rows="4" required placeholder="Опыт, сильные стороны и профессиональная цель"></textarea></label>
+          <label class="resume-wide">Опыт работы<textarea name="experience" rows="6" placeholder="Организация, роль, период, обязанности и результаты"></textarea></label>
+          <label class="resume-wide">Образование и сертификаты<textarea name="education" rows="4" placeholder="Учебное заведение, специальность, год, квалификации"></textarea></label>
+          <label class="resume-wide">Навыки и инструменты<textarea name="skills" rows="3" placeholder="Перечислите навыки через запятую"></textarea></label>
+          <label>Языки<input name="languages" placeholder="Українська C2, Deutsch B1..."></label>
+          <label>LinkedIn / портфолио<input type="url" name="portfolio" placeholder="https://..."></label>
+          <label>Ссылка на готовое CV<input type="url" name="cvLink" placeholder="https://..."></label>
+          <label>Ожидаемая ставка, CHF<input name="salary" placeholder="в час или в месяц"></label>
+          <label class="resume-wide">Что важно учесть администратору<textarea name="adminContext" rows="3" placeholder="График, транспорт, семейные обстоятельства, необходимое обучение"></textarea></label>
+        </div>
+        <label class="check"><input type="checkbox" name="shareConsent" required><span>Разрешаю администратору обрабатывать анкету и передавать резюме подходящим партнерам и работодателям.</span></label>
+        <div class="resume-actions"><button class="button primary" type="submit">Сохранить рабочую анкету</button><button class="button secondary" id="clearResumeButton" type="button">Очистить черновик</button></div>
+      </form>
+
+      <div class="admin-workspace panel">
+        <div class="admin-heading"><div><p class="eyebrow">Рабочее место администратора</p><h3>Реестр резюме</h3></div><button class="button secondary" id="exportResumesButton" type="button">Экспорт JSON</button></div>
+        <div class="admin-filters">
+          <label>Поиск<input id="resumeSearch" placeholder="Имя, ID, роль или навык"></label>
+          <label>Направление<select id="resumeSectorFilter"><option value="">Все направления</option><option>Торговля</option><option>Ремесла</option><option>Фермерство</option><option>Культура</option><option>Образование</option><option>Технологии</option></select></label>
+          <label>Статус обработки<select id="resumeStatusFilter"><option value="">Все статусы</option><option>Новая анкета</option><option>На рассмотрении</option><option>Нужна информация</option><option>Предложена вакансия</option><option>Трудоустроен</option></select></label>
+        </div>
+        <div class="resume-registry" id="resumeRegistry"></div>
+      </div>
+      </details>
+    </section>
+
+    <section id="governance" class="section governance-band">
+      <div class="section-heading">
+        <p class="eyebrow"><a class="eyebrow-link" href="transparent-governance.html">Прозрачное управление</a></p>
+        <h2>Члены определяют развитие кооператива</h2>
+      </div>
+      <div class="governance-grid">
+        <article>
+          <strong>Общее собрание</strong>
+          <p>Утверждает стратегию, бюджет, распределение прибыли и изменения Статута.</p>
+        </article>
+        <article>
+          <strong>Совет представителей</strong>
+          <p>Делегаты от направлений определяют приоритеты и контролируют Правление.</p>
+        </article>
+        <article>
+          <strong>Правление</strong>
+          <p>Организует текущую деятельность, проекты, сделки и партнерства.</p>
+        </article>
+        <article>
+          <strong>Ревизионная комиссия</strong>
+          <p>Проверяет финансовую отчетность и целевое использование средств.</p>
+        </article>
+      </div>
+      <div class="profit-model">
+        <div><strong>50%</strong><span>развитие кооператива</span></div>
+        <div><strong>20%</strong><span>Фонд поддержки талантов</span></div>
+        <div><strong>10%</strong><span>резервный фонд</span></div>
+        <div><strong>20%</strong><span>распределение членам по решению собрания</span></div>
+      </div>
+      <p class="muted">Пример распределения прибыли. Процентные доли ежегодно утверждаются органами управления кооператива.</p>
+    </section>
+
+    <section id="vote" class="section split-band">
+      <div class="section-heading">
+        <p class="eyebrow"><a class="eyebrow-link" href="one-member-one-vote.html">Один член — один голос</a></p>
+        <h2>Участвуйте в решениях кооператива</h2>
+      </div>
+      <div class="workspace two-column">
+        <div class="panel">
+          <h3>Вход участника</h3>
+          <label>
+            Ваш ID
+            <input id="loginId" placeholder="KOLO-157">
+          </label>
+          <button class="button secondary" id="loginButton" type="button">Авторизоваться</button>
+          <p id="authState" class="muted">Статус: не авторизован.</p>
+        </div>
+        <div class="panel">
+          <h3>Текущее голосование</h3>
+          <p>Направить 20% годовой прибыли в Фонд поддержки талантов?</p>
+          <div class="vote-options">
+            <button type="button" data-vote="yes">Да</button>
+            <button type="button" data-vote="no">Нет</button>
+            <button type="button" data-vote="skip">Не компетентен</button>
+          </div>
+          <div class="bars" id="voteBars"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="forum" class="section">
+      <div class="section-heading">
+        <p class="eyebrow"><a class="eyebrow-link" href="communication.html">Коммуникация</a></p>
+        <h2>Площадка для общения и новых тем</h2>
+      </div>
+      <div class="workspace two-column">
+        <form id="topicForm" class="panel">
+          <h3>Предложить тему или проект</h3>
+          <label>
+            Название
+            <input name="title" required placeholder="Совместная ярмарка в кантоне Vaud">
+          </label>
+          <label>
+            Категория
+            <select name="category">
+              <option>Совместный проект</option>
+              <option>Производство</option>
+              <option>Торговля</option>
+              <option>Образование</option>
+              <option>Социальная программа</option>
+            </select>
+          </label>
+          <label>
+            Сообщение
+            <textarea name="body" rows="4" required placeholder="Коротко опишите вопрос или предложение"></textarea>
+          </label>
+          <button class="button primary" type="submit">Опубликовать тему</button>
+        </form>
+        <div class="panel">
+          <h3>Темы сообщества</h3>
+          <div id="topics" class="topics"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pollbot" class="section split-band">
+      <div class="section-heading">
+        <p class="eyebrow"><a class="eyebrow-link" href="poll-builder.html">Бот-конструктор</a></p>
+        <h2>Опросы на разные темы</h2>
+      </div>
+      <div class="workspace two-column">
+        <form id="pollForm" class="panel">
+          <h3>Создать опрос</h3>
+          <label>
+            Вопрос
+            <input name="question" required placeholder="Какая поддержка сейчас приоритетна?">
+          </label>
+          <label>
+            Режим ответов
+            <select name="mode">
+              <option value="standard">Да / Нет / Не компетентен</option>
+              <option value="context">Ответы по контексту вопроса</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Собрать варианты</button>
+        </form>
+        <div class="panel">
+          <h3>Черновик опроса</h3>
+          <div id="pollPreview" class="poll-preview muted">Введите вопрос, чтобы бот предложил варианты ответов.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="media" class="section">
+      <div class="section-heading">
+        <p class="eyebrow"><a class="eyebrow-link" href="media-monitoring.html">Медиа-мониторинг</a></p>
+        <h2>Новости, общественный эффект и открытость</h2>
+      </div>
+      <div class="media-grid">
+        <article class="panel">
+          <h3>Социальный эффект в Швейцарии</h3>
+          <p class="sentiment positive">Тон: осторожно-позитивный</p>
+          <ul>
+            <li>Количество созданных рабочих мест и запущенных проектов.</li>
+            <li>Результаты интеграционных и образовательных программ.</li>
+            <li>Истории участников повышают доверие к социальной экономике.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>Открытая отчетность</h3>
+          <p class="sentiment neutral">Тон: смешанный</p>
+          <ul>
+            <li>Ежеквартальные отчеты Правления о проектах и финансах.</li>
+            <li>Отдельный открытый отчет Фонда поддержки талантов.</li>
+            <li>Ежегодный отчет после проверки Ревизионной комиссией.</li>
+          </ul>
+        </article>
+        <article class="panel social-panel">
+          <h3>Социальные сети и автопостинг</h3>
+          <div class="socials">
+            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://t.me" target="_blank" rel="noreferrer">Telegram</a>
+          </div>
+          <button class="button secondary" id="postButton" type="button">Сформировать автопост</button>
+          <pre id="postDraft" aria-live="polite"></pre>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Торгово-промышленный и социальный кооператив «Коло»</span>
+    <span>Прототип цифровой платформы кооператива · юридические документы и платежи требуют проверки в Швейцарии</span>
+  </footer>
+
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="i18n.js?v=5"></script>
+  <script src="app.js?v=12"></script>
+</body>
+</html>
